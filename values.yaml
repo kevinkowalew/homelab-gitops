@@ -42,6 +42,10 @@ kube-prometheus-stack:
                 - "apigateway:8080"
           metrics_path: /metrics
 gitea:
+  config:
+    server:
+      ROOT_URL: http://gitea.homelab/
+      DOMAIN: gitea.homelab
   namespace: prod
   deployment:
     env:
